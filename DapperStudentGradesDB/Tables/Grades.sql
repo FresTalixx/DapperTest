@@ -1,0 +1,8 @@
+﻿CREATE TABLE [dbo].[Grades]
+(
+ [Id] INT NOT NULL PRIMARY KEY IDENTITY(1,1),
+ [StudentId] INT NOT NULL FOREIGN KEY REFERENCES [dbo].[Students](Id),
+ [Grade] INT NOT NULL,
+ [CreatedAt] DATETIME NOT NULL DEFAULT GETDATE()
+)
+ 

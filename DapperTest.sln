@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DapperTest", "DapperTest\DapperTest.csproj", "{8AEDF2C0-AFA3-40E8-805C-ACDEE6BBDD6E}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "DapperStudentGradesDB", "DapperStudentGradesDB\DapperStudentGradesDB.sqlproj", "{BEDB0C1F-9964-4994-99CA-CA3E6CA4DA82}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8AEDF2C0-AFA3-40E8-805C-ACDEE6BBDD6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AEDF2C0-AFA3-40E8-805C-ACDEE6BBDD6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AEDF2C0-AFA3-40E8-805C-ACDEE6BBDD6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AEDF2C0-AFA3-40E8-805C-ACDEE6BBDD6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEDB0C1F-9964-4994-99CA-CA3E6CA4DA82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEDB0C1F-9964-4994-99CA-CA3E6CA4DA82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEDB0C1F-9964-4994-99CA-CA3E6CA4DA82}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{BEDB0C1F-9964-4994-99CA-CA3E6CA4DA82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEDB0C1F-9964-4994-99CA-CA3E6CA4DA82}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEDB0C1F-9964-4994-99CA-CA3E6CA4DA82}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5DF56ECB-66B2-42BE-8016-8CEA20E8F838}
+	EndGlobalSection
+EndGlobal
